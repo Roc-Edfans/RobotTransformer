@@ -1,0 +1,39 @@
+version: V3
+seed: 42
+output_dir: data
+max_attempts_per_sample: 40
+selector_attempts: 30
+samples_per_scene: 2
+subtask_lengths: [1, 2, 3]
+subtask_length_weights: [0.30, 0.35, 0.35]
+length_test_lengths: [4, 5]
+operation_weights: {MOVE: 0.25, GRASP: 0.20, PICK_AND_PLACE: 0.45, RETURN: 0.10}
+train_template_families: [direct, polite]
+heldout_template_families: [postposed]
+heldout_combinations:
+  - [PICK_AND_PLACE, relative_left]
+  - [GRASP, farthest]
+train_layouts: [uniform, clustered]
+heldout_layout: separated
+counterfactual_splits: [train, test_counterfactual]
+counterfactual_pairs: {position: 30, color: 20, occupancy: 20, language: 30}
+environment:
+  width: 10
+  height: 10
+  object_count: [3, 6]
+  container_count: [2, 4]
+  obstacle_density: 0.15
+  container_capacity: 1
+  initial_occupancy_prob: 0.35
+  max_generation_attempts: 1000
+obstacle_test_density: 0.30
+splits:
+  train: {count: 2000, seed_start: 10000}
+  validation: {count: 300, seed_start: 1000000}
+  test_id: {count: 300, seed_start: 2000000}
+  test_language: {count: 200, seed_start: 3000000}
+  test_composition: {count: 200, seed_start: 4000000}
+  test_length: {count: 200, seed_start: 5000000}
+  test_obstacle: {count: 200, seed_start: 6000000}
+  test_layout: {count: 200, seed_start: 7000000}
+  test_counterfactual: {count: 200, seed_start: 8000000}

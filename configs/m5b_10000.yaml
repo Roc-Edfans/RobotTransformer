@@ -1,0 +1,37 @@
+seed: 42
+device: cpu
+cpu_threads: 4
+interop_threads: 1
+architecture: m5
+model:
+  d_model: 64
+  nhead: 4
+  dim_feedforward: 128
+  dropout: 0.1
+  decoder_layers: 2
+  bidirectional: true
+  language_encoder_layers: 1
+  entity_encoder_layers: 1
+batch_size: 32
+learning_rate: 0.001
+weight_decay: 0.0001
+gradient_clip: 1.0
+max_epochs: 50
+min_epochs: 51
+validation_interval: 2
+early_stopping_checks: 5
+max_decode_steps: 32
+overfit_samples: 128
+overfit_epochs: 200
+overfit_eval_interval: 10
+overfit_target: 0.95
+data_dir: data
+splits:
+- train
+- validation
+save_progress: true
+save_optimizer: true
+output_dir: outputs/m5b_10000
+checkpoint: checkpoints/m5b_10000_best.pt
+train_file: data/expanded/train_10000.jsonl
+vocabulary_reference: outputs/m5b/vocabulary.json

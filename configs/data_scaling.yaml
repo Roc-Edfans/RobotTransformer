@@ -1,0 +1,12 @@
+dataset_config: configs/dataset.yaml
+data_dir: data
+expanded_dir: data/expanded
+blocks:
+  - {count: 3000, seed_start: 10000000, pair_multiplier: 1.5}
+max_distribution_total_variation: 0.08
+max_box_occupancy_delta: 0.05
+models:
+  m5b: configs/m5b.yaml
+  m2: configs/m2_50.yaml
+runs:
+  - {model: m5b, samples: 5000}

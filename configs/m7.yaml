@@ -1,0 +1,8 @@
+# 仅推理。复用 M5-B D5000 的网络、词表及第 42 轮权重。
+checkpoint: checkpoints/m5b_5000_best.pt
+checkpoint_sha256: ddf210b99bcba1bf87dc9b795e5f19907aafa03a03153bb0d32be9ea765c5281
+checkpoint_epoch: 42
+data_dir: data
+split: validation
+max_decode_steps: 32
+constrained: true

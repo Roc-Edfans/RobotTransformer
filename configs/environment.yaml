@@ -1,0 +1,10 @@
+width: 10
+height: 10
+object_count: [3, 6]
+container_count: [2, 4]
+obstacle_density: 0.15
+container_capacity: 1
+seed: 42
+max_generation_attempts: 1000
+initial_occupancy_prob: 0.35
+layout: uniform
