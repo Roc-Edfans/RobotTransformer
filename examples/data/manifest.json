@@ -1,0 +1,17 @@
+{
+  "purpose": "Public smoke-test subset; not a benchmark",
+  "file_hashes": {
+    "train": "c73fba1d6c86520c700afa8d211e16840316266ad728f35a41dcbc8b290271bb",
+    "validation": "ed940e919c5e419b14e5cc1065117d5289f0b80d91cdf5e4f10d0e7cc89ef95a"
+  },
+  "splits": {
+    "train": {
+      "accepted": 32,
+      "source_sha256": "e242ae2f832debc61c04d1bb53b5e4b8d01d56e549674aa111b9f65ba2cdeedf"
+    },
+    "validation": {
+      "accepted": 8,
+      "source_sha256": "cae19d831c0c186efab5eec0ec39e32ca3da5bc149839cd86e8284781ce7a75d"
+    }
+  }
+}
